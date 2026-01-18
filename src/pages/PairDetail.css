@@ -1,0 +1,67 @@
+.pair-detail {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.pair-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.pair-info-box {
+  flex: 1;
+  background-color: var(--background);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+.pair-info-box h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.partner-info h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.partner-info p {
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.report-form-section {
+  margin-bottom: 2rem;
+}
+
+.reports-section {
+  background-color: var(--background);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+.reports-section h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .pair-header {
+    flex-direction: column;
+  }
+
+  .pair-header button {
+    width: 100%;
+  }
+}
